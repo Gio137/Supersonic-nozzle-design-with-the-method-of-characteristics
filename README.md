@@ -1,6 +1,6 @@
 # Supersonic nozzle design with the method of characteristics
 
-[![tests](https://github.com/USERNAME/moc-nozzle-design/actions/workflows/tests.yml/badge.svg)](https://github.com/USERNAME/moc-nozzle-design/actions/workflows/tests.yml)
+[![tests](https://github.com/Gio137/Supersonic-nozzle-design-with-the-method-of-characteristics/actions/workflows/tests.yml/badge.svg)](https://github.com/Gio137/Supersonic-nozzle-design-with-the-method-of-characteristics/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
@@ -30,8 +30,8 @@ uniform, parallel flow at a chosen exit Mach number.
 ## Quick start
 
 ```bash
-git clone https://github.com/USERNAME/moc-nozzle-design.git
-cd moc-nozzle-design
+git clone https://github.com/Gio137/Supersonic-nozzle-design-with-the-method-of-characteristics.git
+cd Supersonic-nozzle-design-with-the-method-of-characteristics
 pip install -e .
 python examples/run_nozzle_design.py            # Me = 2.4, N = 30
 python examples/run_nozzle_design.py --Me 3.0 --N 60 --no-show
@@ -119,7 +119,7 @@ solution lies in between: the gap is the two-dimensional effect.
 ## Project structure
 
 ```
-moc-nozzle-design/
+Supersonic-nozzle-design-with-the-method-of-characteristics/
 ├── src/moc_nozzle/
 │   ├── gasdynamics.py      # Prandtl-Meyer and isentropic relations
 │   ├── unit_processes.py   # axis, interior and wall points
@@ -154,8 +154,7 @@ supersonic wind tunnel), not a finished rocket nozzle.
 
 ## Author
 
-**Giovanni Baccarin**, MSc student in Aerospace Engineering.
-[LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) ·
-[Email](mailto:YOUR-EMAIL)
+**Giovanni Baccarin**, MSc student in Aerospace Engineering
+([@Gio137](https://github.com/Gio137)).
 
 Released under the [MIT License](LICENSE).
